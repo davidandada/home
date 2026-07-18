@@ -1,0 +1,15 @@
+[
+    {
+        "name": "minnameals",
+        "image": "/images/project-logos/minnameals.svg",
+        "description": "minnameals is a all in one meal plan and shopping app, allowing you to create, customise and checkoff your todo list on the go!",
+        "subdomain": "minna",
+        "active": true
+    },
+    {
+        "name": "Fieldle",
+        "description": "Fields Wordle! Track stats, history and compare head to head against the rest of the gang!",
+        "subdomain": "fieldle",
+        "active": false
+    }
+]

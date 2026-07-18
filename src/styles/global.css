@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@theme inline {
+    --font-sans: var(--font-cause), sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --backgroundGrey: #2e3234;
+    --baedaRed: #ff4d4d;
+    --baedaGreen: #6aff4d;
+    --baedaBlue: #4dacff;
+    --baedaPink: #ff99d6;
+    --baedaYellow: #ccb800;
+    --baedaOrange: #ffc06b;
+    --baedaGrey: #535a5f;
+    --baedaRedHover: #b53737;
+    --baedaYellowHover: #ffee54;
+}
+
+body {
+    background-color: var(--backgroundGrey);
+    color: white;
+}
+
+h1 {
+    font-size: 4rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+.button-red {
+    background-color: var(--baedaRed);
+
+    &:hover {
+        background-color: var(--baedaRedHover);
+    }
+}
+
+.button-green {
+    background-color: var(--baedaGreen);
+}
+
+.button-blue {
+    background-color: var(--baedaBlue);
+}
+
+.button-pink {
+    background-color: var(--baedaPink);
+}
+
+.button-yellow {
+    background-color: var(--baedaYellow);
+
+    &:hover {
+        background-color: var(--baedaYellowHover);
+    }
+}
+
+.button-orange {
+    background-color: var(--baedaOrange);
+}
+
+.button-grey {
+    background-color: var(--baedaGrey);
+}
+
+.text-red {
+    color: var(--baedaRed);
+}
+
+.text-green {
+    color: var(--baedaGreen);
+}
+
+.text-blue {
+    color: var(--baedaBlue);
+}
+
+.text-pink {
+    color: var(--baedaPink);
+}
+
+.text-yellow {
+    color: var(--baedaYellow);
+}
+
+.text-orange {
+    color: var(--baedaOrange);
+}
+
+.text-grey {
+    color: var(--baedaGrey);
+}

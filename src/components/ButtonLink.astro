@@ -1,0 +1,9 @@
+---
+const { href } = Astro.props;
+---
+
+<div
+    class="max-w-max p-2 rounded-xl text-black transition-colors button-yellow"
+>
+    <a href={href} class="cursor-pointer"><slot /></a>
+</div>

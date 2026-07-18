@@ -1,0 +1,41 @@
+---
+import { Font } from "astro:assets";
+import projects from "../projects/index.json";
+import ProjectCard from "../components/ProjectCard.astro";
+import "../styles/global.css";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="/images/favicons/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>David & Ada</title>
+		<Font cssVariable="--font-cause" preload />
+	</head>
+	<body>
+		<main class="min-h-svh flex flex-col mx-4">
+			<h1 class="text-center my-8">
+				<span class="text-yellow">David</span> & <span class="text-pink"
+					>Ada</span
+				>
+			</h1>
+			<nav class="grow flex justify-center items-center">
+				<div class="flex gap-8 flex-wrap">
+					{
+						projects.map((project) => (
+							<ProjectCard
+								image={project.image}
+								active={project.active}
+								href={`https://${project.subdomain}.davidandada.com`}
+								title={project.name}
+								description={project.description}
+							/>
+						))
+					}
+				</div>
+			</nav>
+		</main>
+	</body>
+</html>
