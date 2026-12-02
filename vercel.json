@@ -1,0 +1,17 @@
+{
+    "headers": [
+        {
+            "source": "/(.*)\\.xpi",
+            "headers": [
+                {
+                    "key": "Content-Type",
+                    "value": "application/x-xpinstall"
+                },
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow"
+                }
+            ]
+        }
+    ]
+}
